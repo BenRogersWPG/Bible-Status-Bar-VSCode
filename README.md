@@ -55,8 +55,8 @@ See [CHANGELOG](https://github.com/BenRogersWPG/Bible-Status-Bar-VSCode/blob/mai
 * **Author:** Ben Rogers
 * **Date Published:** 10/9/2026, 1:54:49 PM
 * **Publisher:** Ben Rogers
-* **Software Version:** 0.0.2
-* **Last Updated:** 10/9/2026, 7:46:00 PM
+* **Software Version:** 0.0.3
+* **Last Updated:** 11/28/2026, 4:03:00 PM
 * **Average Rating:** 0
 * **Rating Count:** 0
 * **Category:** DeveloperApplication
@@ -90,9 +90,9 @@ See [CHANGELOG](https://github.com/BenRogersWPG/Bible-Status-Bar-VSCode/blob/mai
   "applicationCategory": "DeveloperApplication",
   "downloadUrl": "https://marketplace.visualstudio.com/items?itemName=BenRogersWPG.bible-verse-statusbar",
   "operatingSystem": "Visual Studio Code",
-  "requirements": "1.120.0 or later",
+  "requirements": "1.100.0 or later",
   "screenshot": "https://benrogerswpg.github.io/Bible-Status-Bar-VSCode/images/bible-status-bar-vscode-example.png",
-  "softwareVersion": "0.0.2",
+  "softwareVersion": "0.0.3",
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "0.0",

@@ -1,7 +1,7 @@
 {
 	"name": "bible-verse-statusbar",
 	"displayName": "Bible Verse Status Bar",
-	"icon": "images/icon.webp",
+	"icon": "images/icon.png",
 	"description": "Shows a random Bible verse in the VS Code status bar, which changes over time.",
 	"version": "0.0.3",
 	"publisher": "BenRogersWPG",
