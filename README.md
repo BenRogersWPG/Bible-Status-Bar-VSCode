@@ -9,6 +9,8 @@ Shows a random Bible verse in the VS Code status bar, which changes over time.
 - Displays a Bible verse in the VS Code status bar.
 - Shows the full verse in the tooltip when you hover over the status bar item.
 - Clicking the status bar item can either show the full verse in a notification or display a new random verse, depending on your settings.
+- Runs in VS Code for the Web, including `vscode.dev` and `github.dev`.
+
 
 ## Extension Settings ⚙️
 

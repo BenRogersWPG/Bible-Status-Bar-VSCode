@@ -3,7 +3,7 @@
 	"displayName": "Bible Verse Status Bar",
 	"icon": "images/icon.webp",
 	"description": "Shows a random Bible verse in the VS Code status bar, which changes over time.",
-	"version": "0.0.2",
+	"version": "0.0.3",
 	"publisher": "BenRogersWPG",
 	"author": {
 		"name": "Ben Rogers"
@@ -57,6 +57,7 @@
 		"onStartupFinished"
 	],
 	"main": "./out/extension.js",
+	"browser": "./out/extension.js",
 	"contributes": {
 		"commands": [
 			{
@@ -184,7 +185,7 @@
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
 		"@stylistic/eslint-plugin": "^6.0.1",
-		"@types/vscode": "^1.146.0",
+		"@types/vscode": "^1.100.0",
 		"eslint": "^10.15.0",
 		"typescript": "^7.0.2",
 		"typescript-eslint": "^8.74.0"
