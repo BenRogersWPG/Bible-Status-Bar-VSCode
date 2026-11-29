@@ -1,7 +1,14 @@
 # Changelog
+## \[1.0.0] (2026-11-29)
+### Features
+* Added a new setting that will show a one-time verse notification 90 seconds after VS Code starts. Using this as a trigger to actually read the verse each time. Default is `false` to avoid annoying users who don't want it. Can be enabled in settings: `bibleVerse.showVerseOnStartup`. Let me know if you want this to be further customizable, such as being able to adjust the delay time or to have it repeat every time the verse changes (as it only will display when first loading VS Code). I can add those features if there's interest.
+
+### Documentation
+* Improved the descriptions of some of the settings in the Readme file.
+
 ## \[0.0.3] (2026-11-28)
 ### Features
-* Working on support for VSCode for the Web [(vscode.dev)](https://vscode.dev/)
+* Added support for VSCode for the Web [(vscode.dev)](https://vscode.dev/)
 
 ### House Keeping
 * Tested on VS Code 1.148 🧪

@@ -64,6 +64,7 @@ let currentVerse: BibleVerse | undefined;
 let secretStorage: vscode.SecretStorage;
 let cachedBibleIndex: { bibleId: string; passageIds: string[] } | undefined;
 let refreshInterval: ReturnType<typeof setInterval> | undefined;
+let startupNotificationTimeout: ReturnType<typeof setTimeout> | undefined;
 const bibleVersionAbbreviations = new Map<string, string>();
 
 export function activate(context: vscode.ExtensionContext) {
@@ -113,6 +114,14 @@ export function activate(context: vscode.ExtensionContext) {
 	statusBarItem.command = 'bibleVerse.statusBarClick';
 	subscriptions.push(statusBarItem);
 	updateRefreshSchedule();
+	if (vscode.workspace.getConfiguration('bibleVerse').get<boolean>('showVerseOnStartup', false)) {
+		startupNotificationTimeout = setTimeout(() => {
+			startupNotificationTimeout = undefined;
+			if (vscode.workspace.getConfiguration('bibleVerse').get<boolean>('showVerseOnStartup', false)) {
+				showCurrentVerseNotification();
+			}
+		}, 90 * 1000);
+	}
 	subscriptions.push(vscode.workspace.onDidChangeConfiguration(event => {
 		if (event.affectsConfiguration('bibleVerse.refreshMode') || event.affectsConfiguration('bibleVerse.refreshFrequency')) {
 			updateRefreshSchedule();
@@ -127,6 +136,10 @@ export function deactivate(): void {
 	if (refreshInterval !== undefined) {
 		clearInterval(refreshInterval);
 		refreshInterval = undefined;
+	}
+	if (startupNotificationTimeout !== undefined) {
+		clearTimeout(startupNotificationTimeout);
+		startupNotificationTimeout = undefined;
 	}
 	statusBarItem?.dispose();
 }

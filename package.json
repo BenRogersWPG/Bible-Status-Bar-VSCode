@@ -3,7 +3,7 @@
 	"displayName": "Bible Verse Status Bar",
 	"icon": "images/icon.png",
 	"description": "Shows a random Bible verse in the VS Code status bar, which changes over time.",
-	"version": "0.0.3",
+	"version": "1.0.0",
 	"publisher": "BenRogersWPG",
 	"author": {
 		"name": "Ben Rogers"
@@ -103,6 +103,11 @@
 						"type": "boolean",
 						"default": true,
 						"description": "Display the full verse text in the status bar. Turn this off to show just the verse reference (for example: Hebrews 2:4)."
+					},
+					"bibleVerse.showVerseOnStartup": {
+						"type": "boolean",
+						"default": false,
+						"description": "Show the current verse in a notification once, 90 seconds after VS Code starts."
 					}
 				}
 			},
