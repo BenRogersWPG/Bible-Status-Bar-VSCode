@@ -65,6 +65,7 @@ See [CHANGELOG](https://github.com/BenRogersWPG/Bible-Status-Bar-VSCode/blob/mai
 * **Unique Identifier:** BenRogersWPG.bible-verse-statusbar
 * **Install URL:** [https://marketplace.visualstudio.com/items?itemName=BenRogersWPG.bible-verse-statusbar](https://marketplace.visualstudio.com/items?itemName=BenRogersWPG.bible-verse-statusbar)
 * **Project URL:** [https://github.com/BenRogersWPG/Bible-Status-Bar-VSCode](https://github.com/BenRogersWPG/Bible-Status-Bar-VSCode)
+* **Pages URL:** [https://benrogerswpg.github.io/Bible-Status-Bar-VSCode/](https://benrogerswpg.github.io/Bible-Status-Bar-VSCode/)
 
 * [![code checks](https://img.shields.io/github/check-runs/BenRogersWPG/Bible-Status-Bar-VSCode/main)](https://github.com/BenRogersWPG/Bible-Status-Bar-VSCode)
 
