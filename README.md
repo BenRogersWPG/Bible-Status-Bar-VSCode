@@ -2,7 +2,7 @@
 
 Shows a random Bible verse in the VS Code status bar, which changes over time.
 
-![Bible Status Bar VSCode Extension Example](images/bible-status-bar-vscode-example.png)
+![Bible Status Bar VSCode Extension Example](https://raw.githubusercontent.com/BenRogersWPG/Bible-Status-Bar-VSCode/master/images/bible-status-bar-vscode-example.png)
 
 ## Features ✨
 
