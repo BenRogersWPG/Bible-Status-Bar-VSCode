@@ -57,8 +57,8 @@ See [CHANGELOG](https://github.com/BenRogersWPG/Bible-Status-Bar-VSCode/blob/mai
 * **Author:** Ben Rogers
 * **Date Published:** 10/9/2026, 1:54:49 PM
 * **Publisher:** Ben Rogers
-* **Software Version:** 1.0.0
-* **Last Updated:** 11/29/2026, 12:06:00 PM
+* **Software Version:** 1.0.1
+* **Last Updated:** 12/06/2026, 01:05:00 PM
 * **Average Rating:** 0
 * **Rating Count:** 0
 * **Category:** DeveloperApplication
@@ -96,7 +96,7 @@ See [CHANGELOG](https://github.com/BenRogersWPG/Bible-Status-Bar-VSCode/blob/mai
   "operatingSystem": "Visual Studio Code",
   "requirements": "1.100.0 or later",
   "screenshot": "https://benrogerswpg.github.io/Bible-Status-Bar-VSCode/images/bible-status-bar-vscode-example.png",
-  "softwareVersion": "1.0.0",
+  "softwareVersion": "1.0.1",
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "0.0",
