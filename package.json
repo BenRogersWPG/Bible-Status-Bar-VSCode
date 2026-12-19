@@ -193,6 +193,6 @@
 		"@types/vscode": "^1.150.0",
 		"eslint": "^10.17.0",
 		"typescript": "^7.0.2",
-		"typescript-eslint": "^8.75.0"
+		"typescript-eslint": "^8.76.0"
 	}
 }
